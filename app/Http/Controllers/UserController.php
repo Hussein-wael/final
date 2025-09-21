@@ -24,7 +24,7 @@ class UserController extends Controller
             'name' => 'required|string|max:255',
             'email' => 'required|email|unique:users,email',
             'password' => 'required|min:8',
-            'role' => 'required|in:student,instructor',
+            'role' => 'required|in:doctor,user',
         ]);
 
 
@@ -35,7 +35,7 @@ class UserController extends Controller
             'role'=>$request->role,
         ]);
 
-        return view('finish');
+        return view('patients.home');
 
     }
 }

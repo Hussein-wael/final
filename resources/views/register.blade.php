@@ -113,8 +113,8 @@ body {
 
             <select name="role" class="form-select">
                 <option value="">-- Select Role --</option>
-                <option value="student">Student</option>
-                <option value="instructor">Instructor</option>
+                <option value="doctor">Doctor</option>
+                <option value="user">User</option>
             </select>
             @error('role') <div class="text-danger">{{ $message }}</div>@enderror
 

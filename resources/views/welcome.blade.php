@@ -119,9 +119,8 @@ footer a:hover {
 </nav>
 
 <section class="hero">
-  <h1>Welcome</h1>
-  <h2>To Our Website</h2>
-  <p>شوية كلام </p>
+  <h1>Welcome To Our clinic</h1>
+  <h2> Please Register to acsess and see the patients and see their treatments </h2>
 </section>
 
 <footer>
